@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Professional arborist services in Traverse City and Northern Michigan. Knowledgeable, fair, and perfection-driven tree care."
+    />
+    <meta
+      name="keywords"
+      content="Traverse City arborist, Northern Michigan tree services, tree removal Traverse City, tree trimming Traverse City, professional arborists Michigan"
+    />
+    <title>Arbor Tech Outdoors | Traverse City Tree Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ========== NAVIGATION ========== -->
+    <header>
+      <nav>
+        <div class="logo" aria-label="Arbor Tech Outdoors">
+          🌲 Arbor Tech Outdoors
+        </div>
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="#home" aria-label="Navigate to Home section">Home</a>
+          </li>
+          <li>
+            <a href="#about" aria-label="Navigate to About Us section"
+              >About Us</a
+            >
+          </li>
+          <li>
+            <a href="#contact" aria-label="Navigate to Contact section"
+              >Contact</a
+            >
+          </li>
+        </ul>
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main>
+      <!-- ========== HOME PAGE ========== -->
+      <div id="home" class="page">
+        <!-- Hero Section -->
+        <section class="hero">
+          <div class="hero-content">
+            <h1>Professional Tree Care for Northern Michigan</h1>
+            <p>Knowledgeable. Fair. Professional. Perfection-Driven.</p>
+            <button
+              class="cta-button"
+              onclick="scrollToContact()"
+              aria-label="Get a free quote from Arbor Tech Outdoors"
+            >
+              Get a Free Quote
+            </button>
+          </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services">
+          <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">
+              Comprehensive tree care solutions for residential and commercial
+              properties throughout Northern Michigan
+            </p>
+
+            <div class="services-grid">
+              <article class="service-card">
+                <div class="service-icon" aria-hidden="true">🪓</div>
+                <h3>Tree Removal</h3>
+                <p>
+                  Safe and efficient removal of hazardous or unwanted trees. We
+                  handle trees of all sizes with precision and care to protect
+                  your property.
+                </p>
+              </article>
+
+              <article class="service-card">
+                <div class="service-icon" aria-hidden="true">✂️</div>
+                <h3>Tree Trimming</h3>
+                <p>
+                  Expert pruning and trimming to maintain tree health and
+                  appearance. Our certified arborists ensure proper technique
+                  for optimal growth.
+                </p>
+              </article>
+
+              <article class="service-card">
+                <div class="service-icon" aria-hidden="true">🌳</div>
+                <h3>Stump Grinding</h3>
+                <p>
+                  Complete stump removal to reclaim your yard space. We grind
+                  stumps below ground level for a clean, usable landscape.
+                </p>
+              </article>
+
+              <article class="service-card">
+                <div class="service-icon" aria-hidden="true">⚡</div>
+                <h3>Storm Cleanup</h3>
+                <p>
+                  Rapid response to storm damage with emergency tree services.
+                  We're available 24/7 to clear fallen trees and hazardous
+                  branches.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why-choose">
+          <div class="container">
+            <h2 class="section-title">Why Choose Arbor Tech Outdoors?</h2>
+            <p class="section-subtitle">
+              We're committed to excellence in every aspect of our work
+            </p>
+
+            <div class="features-grid">
+              <article class="feature">
+                <div class="feature-icon" aria-hidden="true">🎓</div>
+                <h3>Experience</h3>
+                <p>Years of expertise in arboriculture and tree care</p>
+              </article>
+
+              <article class="feature">
+                <div class="feature-icon" aria-hidden="true">⚡</div>
+                <h3>Fast Response</h3>
+                <p>Quick scheduling and emergency services available</p>
+              </article>
+
+              <article class="feature">
+                <div class="feature-icon" aria-hidden="true">💰</div>
+                <h3>Fair Pricing</h3>
+                <p>Transparent quotes with no hidden fees</p>
+              </article>
+
+              <article class="feature">
+                <div class="feature-icon" aria-hidden="true">🛡️</div>
+                <h3>Safety First</h3>
+                <p>Fully insured with top safety standards</p>
+              </article>
+
+              <article class="feature">
+                <div class="feature-icon" aria-hidden="true">⭐</div>
+                <h3>Professionalism</h3>
+                <p>Courteous service from start to finish</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="contact-section" id="contact-form">
+          <div class="container">
+            <h2 class="section-title">Get Your Free Quote</h2>
+            <p class="section-subtitle">
+              Tell us about your project and we'll get back to you promptly
+            </p>
+
+            <div class="contact-content">
+              <form
+                class="contact-form"
+                id="quoteForm"
+                onsubmit="handleFormSubmit(event)"
+              >
+                <div class="form-group">
+                  <label for="name">Your Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    aria-required="true"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Your Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    aria-required="true"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="message">Tell Us About Your Project</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    required
+                    aria-required="true"
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">
+                  Get My Quote
+                </button>
+
+                <div class="form-message" id="formMessage" role="alert">
+                  Thank you! We'll be in touch soon.
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ========== ABOUT US PAGE ========== -->
+      <div id="about" class="page hidden">
+        <!-- About Intro Section -->
+        <section class="about-intro">
+          <div class="container">
+            <h1 class="section-title">About Arbor Tech Outdoors</h1>
+            <div class="intro-content">
+              <p>
+                Arbor Tech Outdoors was founded by three lifelong friends who
+                share a passion for the outdoors and a commitment to excellence.
+                Based in Traverse City, Michigan, we bring professional arborist
+                services to Northern Michigan with a personal touch that only
+                comes from genuine care for our community and its natural
+                beauty.
+              </p>
+              <p>
+                What started as weekend projects helping neighbors has grown
+                into a full-service tree care company. We combine years of
+                hands-on experience with certified arborist knowledge to deliver
+                safe, efficient, and environmentally responsible tree services.
+                Whether it's a routine trim or emergency storm cleanup, we
+                approach every job with the same dedication to quality and
+                customer satisfaction.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="team-section">
+          <div class="container">
+            <h2 class="section-title">Meet Our Team</h2>
+
+            <article class="team-member">
+              <div class="team-photo" aria-label="Team member photo">JM</div>
+              <div class="team-info">
+                <h3>Jake Morrison</h3>
+                <p class="role">Lead Arborist & Co-Founder</p>
+                <p>
+                  Jake has been working with trees since he was a teenager,
+                  learning from his grandfather who was a forester. With over 12
+                  years of experience and ISA certification, Jake leads our team
+                  with expert knowledge of tree health, proper pruning
+                  techniques, and safe removal practices. His attention to
+                  detail ensures every job meets the highest standards of
+                  quality and safety.
+                </p>
+              </div>
+            </article>
+
+            <article class="team-member">
+              <div class="team-photo" aria-label="Team member photo">MC</div>
+              <div class="team-info">
+                <h3>Mike Chen</h3>
+                <p class="role">Operations Manager & Co-Founder</p>
+                <p>
+                  Mike brings business acumen and operational excellence to
+                  Arbor Tech Outdoors. His background in project management
+                  ensures every job runs smoothly from initial quote to final
+                  cleanup. Mike is dedicated to fair pricing and transparent
+                  communication, making sure our clients always know what to
+                  expect. His problem-solving skills and commitment to customer
+                  satisfaction have earned us countless loyal customers.
+                </p>
+              </div>
+            </article>
+
+            <article class="team-member">
+              <div class="team-photo" aria-label="Team member photo">TB</div>
+              <div class="team-info">
+                <h3>Tyler Brooks</h3>
+                <p class="role">Safety Coordinator & Co-Founder</p>
+                <p>
+                  Tyler's priority is keeping our team and your property safe on
+                  every job. With extensive training in safety protocols and
+                  risk assessment, Tyler ensures we follow best practices and
+                  industry standards. His careful planning and thorough approach
+                  mean we complete even the most challenging jobs without
+                  incident. Tyler's dedication to safety gives our clients peace
+                  of mind knowing their property is in responsible hands.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <!-- ========== CONTACT PAGE ========== -->
+      <div id="contact" class="page hidden">
+        <section class="contact-section">
+          <div class="container">
+            <h1 class="section-title">Get in Touch with Arbor Tech Outdoors</h1>
+            <p class="section-subtitle">
+              Ready to schedule a service or have questions? We're here to help!
+            </p>
+
+            <div class="contact-content">
+              <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p>
+                  <strong>Email:</strong>
+                  <a href="mailto:info@arbortechoutdoors.com"
+                    >info@arbortechoutdoors.com</a
+                  >
+                </p>
+                <p>
+                  <strong>Phone:</strong>
+                  <a href="tel:+12315551234">(231) 555-1234</a>
+                </p>
+                <p>
+                  <strong>Service Area:</strong> Traverse City & Northern
+                  Michigan
+                </p>
+              </div>
+
+              <form
+                class="contact-form"
+                id="contactForm"
+                onsubmit="handleFormSubmit(event)"
+              >
+                <div class="form-group">
+                  <label for="contact-name">Your Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    required
+                    aria-required="true"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Your Email</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    required
+                    aria-required="true"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-message">Your Message</label>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    required
+                    aria-required="true"
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">
+                  Send Message
+                </button>
+
+                <div class="form-message" id="contactFormMessage" role="alert">
+                  Thank you! We'll be in touch soon.
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 Arbor Tech Outdoors. All rights reserved.</p>
+        <p>Professional Tree Services in Traverse City & Northern Michigan</p>
+      </div>
+    </footer>
+
+    <!-- Link to external JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
